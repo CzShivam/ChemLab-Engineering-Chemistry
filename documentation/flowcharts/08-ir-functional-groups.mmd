@@ -1,0 +1,12 @@
+flowchart TD
+A([Start]) --> B[/Input IR peak in cm-1/]
+B --> C{Peak valid?}
+C -- No --> D[Show error]
+C -- Yes --> E{Compare reference ranges}
+E --> F[O-H: 3200–3600]
+E --> G[C-H: 2850–3000]
+E --> H[C=O near 1700]
+F --> I[/Display probable group/]
+G --> I
+H --> I
+I --> J([End])

@@ -1,0 +1,6 @@
+flowchart TD
+A([Start]) --> B[/Input polymer name/]
+B --> C{In polymer database?}
+C -- No --> D[Display not found]
+C -- Yes --> E[Display class, monomer, properties, applications]
+E --> F([End])

@@ -1,0 +1,9 @@
+flowchart TD
+A([Start]) --> B[/Input viscosity at 40 and 100 C/]
+B --> C{Positive?}
+C -- No --> D[Show error]
+C -- Yes --> E[Calculate viscosity ratio]
+E --> F[/Input flash, fire, cloud and pour points/]
+F --> G[Check fire point > flash point]
+G --> H[Explain VI requires ASTM D2270 references]
+H --> I([End])

@@ -1,0 +1,7 @@
+flowchart TD
+A([Start]) --> B[/Input absorbance, epsilon and path length/]
+B --> C{Valid values?}
+C -- No --> D[Show error]
+C -- Yes --> E[Concentration = A / epsilon l]
+E --> F[/Display concentration/]
+F --> G([End])

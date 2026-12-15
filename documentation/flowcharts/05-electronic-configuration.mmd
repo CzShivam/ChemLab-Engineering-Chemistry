@@ -1,0 +1,7 @@
+flowchart TD
+A([Start]) --> B[/Input atomic number 1–20/]
+B --> C{Valid?}
+C -- No --> D[Show error]
+C -- Yes --> E[Lookup element record]
+E --> F[Display configuration, period, block, valence]
+F --> G([End])

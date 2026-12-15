@@ -1,0 +1,8 @@
+flowchart TD
+A([Start]) --> B[/Input EDTA volume, molarity, sample volume/]
+B --> C{Valid values?}
+C -- No --> D[Show error]
+C -- Yes --> E[Hardness = V × M × 100000 / S]
+E --> F[Classify water hardness]
+F --> G[/Display result/]
+G --> H([End])

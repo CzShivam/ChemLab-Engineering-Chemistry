@@ -1,0 +1,8 @@
+flowchart TD
+A([Start]) --> B[/Input wavelength in micrometres/]
+B --> C{Positive?}
+C -- No --> D[Show error]
+C -- Yes --> E[Convert wavelength to metres and centimetres]
+E --> F[Calculate frequency and wavenumber]
+F --> G[/Display Hz and cm-1/]
+G --> H([End])
